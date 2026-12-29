@@ -24,7 +24,7 @@ GLYPHS = {
 LINES = [
     "你好，我是 Jay。",
     "白天教機器人送藥，晚上教模型解謎。",
-    "偶爾寫寫輸入法，和視覺小說工具。",
+    "偶爾也做做視覺小說的工具。",
     "那麼，要走哪一條路線？",
 ]
 
@@ -58,9 +58,6 @@ CARDS = [
     ("arc-agi-2", "ARC-AGI-2 實驗紀錄", "Kaggle ARC Prize 2026 的解題實驗", "拿到 145/172，查出是資料外洩，作廢", "Python / PyTorch / 以 NVARC 為基底", BLUE,
      ["bbb....rrr", "b.b....r.r", "bbb....rrr", "..........", "....yy....", "....yy....", "..........", "ggg....kkk", "g.g....k.k", "ggg....kkk"],
      ["bbb....rrr", "byb....ryr", "bbb....rrr", "..........", "..........", "..........", "..........", "ggg....ppp", "gyg....pyp", "ggg....ppp"]),
-    ("smart-ime", "smart_input_method", "免切換中英文的 macOS 注音輸入法", "原型階段，引擎用 Swift 自己寫", "Swift / InputMethodKit", SKY,
-     [".ssssssss.", "swwwwwwwws", "swwkwwwwws", "swkwwwwwws", "swkkkkkwws", "swwwwwkwws", "swwwkkwwws", "swwwwwwwws", ".ssssssss.", ".bbbbbbbb."],
-     ["..........", ".ssssssss.", "swwwwwwwws", "swwkwwwwws", "swkwwwwwws", "swkkkkkwws", "swwwwwkwws", "swwwkkwwws", "swwwwwwwws", ".ssssssss."]),
     ("renpy-builder", "renpy-galgame-builder", "做 Ren'Py 視覺小說的 Codex skill", "會抓缺圖、錯尺寸和沒去背的立繪", "Python / Pillow / Ren'Py", PINK,
      ["..........", ".pp....pp.", "pwwp..pppp", "pwpppppppp", "pppppppppp", ".pppppppp.", "..pppppp..", "...pppp...", "....pp....", ".........."],
      ["..........", "..........", "..pp..pp..", ".pwpppppp.", ".pppppppp.", ".pppppppp.", "..pppppp..", "...pppp...", "....pp....", ".........."]),

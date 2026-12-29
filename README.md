@@ -1,5 +1,5 @@
 <p align="center">
-<img src="assets/hero.svg" width="846" alt="JAYWANG。你好，我是 Jay。白天教機器人送藥，晚上教模型解謎。偶爾寫寫輸入法，和視覺小說工具。那麼，要走哪一條路線？">
+<img src="assets/hero.svg" width="846" alt="JAYWANG。你好，我是 Jay。白天教機器人送藥，晚上教模型解謎。偶爾也做做視覺小說的工具。那麼，要走哪一條路線？">
 </p>
 
 <p align="center">Medical AI, LLM experiments, and small tools I wanted to exist.</p>
@@ -21,6 +21,5 @@
 ### ▶ 日常路線
 
 <p align="center">
-<a href="https://github.com/jaywang172/smart_input_method"><img src="assets/smart-ime.svg" width="400" alt="smart_input_method：免切換中英文的 macOS 注音輸入法原型"></a>
 <a href="https://github.com/jaywang172/renpy-galgame-builder"><img src="assets/renpy-builder.svg" width="400" alt="renpy-galgame-builder：製作與檢查 Ren&#39;Py 視覺小說的 Codex skill"></a>
 </p>
