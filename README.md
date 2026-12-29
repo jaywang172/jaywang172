@@ -1,5 +1,5 @@
 <p align="center">
-<img src="assets/hero.svg" width="846" alt="JAYWANG。你好，我是 Jay。白天教機器人送藥，晚上教模型解謎。偶爾也做做視覺小說的工具。那麼，要走哪一條路線？">
+<picture><source media="(max-width: 600px)" srcset="assets/hero-m.svg"><img src="assets/hero.svg" width="804" alt="JAYWANG。你好，我是 Jay。白天教機器人送藥，晚上教模型解謎。偶爾也做做視覺小說的工具。那麼，要走哪一條路線？"></picture>
 </p>
 
 <p align="center">Medical AI, LLM experiments, and small tools I wanted to exist.</p>
@@ -7,7 +7,7 @@
 ### ▶ 開源成就
 
 <p align="center">
-<a href="https://github.com/google/adk-python/commits?author=jaywang172"><img src="assets/opensource.svg" width="804" alt="google/adk-python：5 個 PR 已進主線"></a>
+<a href="https://github.com/google/adk-python/commits?author=jaywang172"><picture><source media="(max-width: 600px)" srcset="assets/opensource-m.svg"><img src="assets/opensource.svg" width="804" alt="google/adk-python：5 個 PR 已進主線"></picture></a>
 </p>
 
 Google 的開源 AI agent 開發框架，我主要在修它的 callback 與事件流程。
@@ -35,5 +35,5 @@ Google 的開源 AI agent 開發框架，我主要在修它的 callback 與事�
 ### ▶ 日常路線
 
 <p align="center">
-<a href="https://github.com/jaywang172/renpy-galgame-builder"><img src="assets/renpy-builder.svg" width="400" alt="renpy-galgame-builder：製作與檢查 Ren&#39;Py 視覺小說的 Codex skill"></a>
+<a href="https://github.com/jaywang172/renpy-galgame-builder"><picture><source media="(max-width: 600px)" srcset="assets/renpy-builder-m.svg"><img src="assets/renpy-builder.svg" width="804" alt="renpy-galgame-builder：製作與檢查 Ren&#39;Py 視覺小說的 Codex skill"></picture></a>
 </p>
