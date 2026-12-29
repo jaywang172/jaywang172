@@ -174,8 +174,36 @@ def card(title, d1, d2, tech, accent, a, b):
 </g></svg>'''
 
 
+TROPHY = [
+    "..........", ".yyyyyyyy.", "yywyyyyyyy", "y.wyyyyy.y", "yywyyyyyyy",
+    "..yyyyyy..", "...yyyy...", "....yy....", "....yy....", "..oooooo.."]
+
+
+def trophy_banner(count, repo, note):
+    w, h = 804, 150
+    # 每個方塊代表一個已進主線的 PR，依序點亮
+    dots = "".join(f'<rect class="d" style="animation-delay:{i*.25}s" x="{w-50-(count-i)*38}" y="59" width="32" height="32" fill="{PALETTE[i % 7]}"/>'
+                   for i in range(count))
+    title = f"{count} 個 PR 已進 {repo} 主線"
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" font-family="{FONT}" role="img" aria-labelledby="t">
+<title id="t">{escape(title)}。{escape(note)}</title>
+<style>.d{{transform-box:fill-box;transform-origin:center;animation:pop 5s infinite both}}
+@keyframes pop{{0%{{transform:scale(0)}}5%{{transform:scale(1.25)}}8%,92%{{transform:none}}97%,100%{{transform:scale(0)}}}}
+.t{{animation:hop 1.2s steps(2,jump-none) infinite alternate}}@keyframes hop{{to{{transform:translateY(-6px)}}}}
+@media (prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style>
+<clipPath id="round"><rect width="{w}" height="{h}" rx="10"/></clipPath>
+<g clip-path="url(#round)">{grid(w, h, 18)}
+<rect width="140" height="{h}" fill="{YELLOW}" opacity=".2"/>
+<g shape-rendering="crispEdges" transform="translate(25 33)"><g class="t">{sprite(TROPHY, 9, {"y": YELLOW, "w": "#ffffff", "o": ORANGE})}</g></g>
+<text x="166" y="69" font-size="32" font-weight="700" fill="{YELLOW}">{escape(repo)}</text>
+<text x="166" y="108" font-size="24" fill="#fff">{escape(note)}</text>
+{dots}</g></svg>'''
+
+
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
     (OUT / "hero.svg").write_text(hero(), encoding="utf-8")
     for name, *rest in CARDS:
         (OUT / f"{name}.svg").write_text(card(*rest), encoding="utf-8")
+    (OUT / "opensource.svg").write_text(
+        trophy_banner(5, "google/adk-python", "5 個 PR 已進主線"), encoding="utf-8")

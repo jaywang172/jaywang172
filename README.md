@@ -4,6 +4,20 @@
 
 <p align="center">Medical AI, LLM experiments, and small tools I wanted to exist.</p>
 
+### ▶ 開源成就
+
+<p align="center">
+<a href="https://github.com/google/adk-python/commits?author=jaywang172"><img src="assets/opensource.svg" width="804" alt="google/adk-python：5 個 PR 已進主線"></a>
+</p>
+
+Google 的開源 AI agent 開發框架，我主要在修它的 callback 與事件流程。
+
+- [#7185](https://github.com/google/adk-python/pull/7185) runner 改用外掛處理後的事件，判斷要不要存檔
+- [#7081](https://github.com/google/adk-python/pull/7081) 補測試：live 模式結束後不再觸發 after callback
+- [#7008](https://github.com/google/adk-python/pull/7008) `before_run` 提早結束時，也會觸發 `on_event` callback
+- [#7022](https://github.com/google/adk-python/pull/7022) 校正 callback 文件，讓說明與實際行為一致
+- [#3113](https://github.com/google/adk-python/pull/3113) 重構 callback 系統，消除重複程式碼
+
 ### ▶ 醫療路線
 
 <p align="center">
